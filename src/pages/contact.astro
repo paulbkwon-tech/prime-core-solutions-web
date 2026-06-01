@@ -1,0 +1,201 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="협업 제안 & 문의 — Prime Core Solutions"
+  description="사업 제휴, 협업 제안, 미디어 문의 — 어떤 이야기든 환영합니다. primecore.korea@gmail.com"
+>
+  <Header />
+
+  <main>
+    <!-- Page Hero -->
+    <section
+      class="relative pt-32 pb-20 px-6 overflow-hidden"
+      style="background-color: #0A1E3D;"
+    >
+      <div
+        class="absolute inset-0 opacity-10"
+        style="background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=1920&q=80&auto=format&fit=crop'); background-size: cover; background-position: center;"
+        aria-hidden="true"
+      ></div>
+      <div class="relative z-10 max-w-4xl mx-auto">
+        <div class="fade-in">
+          <span
+            class="inline-block text-xs font-semibold tracking-widest uppercase mb-4 px-3 py-1 rounded-full border"
+            style="color: #2E86DE; border-color: rgba(46,134,222,0.4); background-color: rgba(46,134,222,0.08);"
+          >
+            Contact
+          </span>
+        </div>
+        <h1 class="fade-in text-4xl sm:text-5xl font-bold text-white mb-4 tracking-tight">
+          협업 제안 &amp; 문의
+        </h1>
+        <p class="fade-in text-lg" style="color: rgba(255,255,255,0.7);">
+          사업 제휴, 협업 제안, 미디어 문의 — 어떤 이야기든 환영합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="py-20 px-6" style="background-color: #FAFAFA;">
+      <div class="max-w-2xl mx-auto">
+        <form id="contact-form" class="fade-in space-y-5" novalidate>
+          <!-- Name -->
+          <div>
+            <label for="name" class="block text-sm font-semibold mb-1.5" style="color: #0A1E3D;">
+              이름 <span class="text-red-500" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="홍길동"
+              class="w-full px-4 py-3 rounded-xl border text-sm outline-none transition-all duration-200 focus:ring-2"
+              style="border-color: rgba(10,30,61,0.15); background-color: white; color: #1A1A1A; --tw-ring-color: rgba(46,134,222,0.3);"
+            />
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label for="email" class="block text-sm font-semibold mb-1.5" style="color: #0A1E3D;">
+              이메일 <span class="text-red-500" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="example@company.com"
+              class="w-full px-4 py-3 rounded-xl border text-sm outline-none transition-all duration-200 focus:ring-2"
+              style="border-color: rgba(10,30,61,0.15); background-color: white; color: #1A1A1A; --tw-ring-color: rgba(46,134,222,0.3);"
+            />
+          </div>
+
+          <!-- Company (optional) -->
+          <div>
+            <label for="company" class="block text-sm font-semibold mb-1.5" style="color: #0A1E3D;">
+              회사명 <span class="text-xs font-normal" style="color: rgba(26,26,26,0.45);">(선택)</span>
+            </label>
+            <input
+              type="text"
+              id="company"
+              name="company"
+              placeholder="주식회사 예시"
+              class="w-full px-4 py-3 rounded-xl border text-sm outline-none transition-all duration-200 focus:ring-2"
+              style="border-color: rgba(10,30,61,0.15); background-color: white; color: #1A1A1A; --tw-ring-color: rgba(46,134,222,0.3);"
+            />
+          </div>
+
+          <!-- Subject -->
+          <div>
+            <label for="subject" class="block text-sm font-semibold mb-1.5" style="color: #0A1E3D;">
+              제목 <span class="text-red-500" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              required
+              placeholder="협업 제안 드립니다"
+              class="w-full px-4 py-3 rounded-xl border text-sm outline-none transition-all duration-200 focus:ring-2"
+              style="border-color: rgba(10,30,61,0.15); background-color: white; color: #1A1A1A; --tw-ring-color: rgba(46,134,222,0.3);"
+            />
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label for="message" class="block text-sm font-semibold mb-1.5" style="color: #0A1E3D;">
+              메시지 <span class="text-red-500" aria-hidden="true">*</span>
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              rows="6"
+              placeholder="문의 내용을 자유롭게 작성해 주세요."
+              class="w-full px-4 py-3 rounded-xl border text-sm outline-none transition-all duration-200 focus:ring-2 resize-none"
+              style="border-color: rgba(10,30,61,0.15); background-color: white; color: #1A1A1A; --tw-ring-color: rgba(46,134,222,0.3);"
+            ></textarea>
+          </div>
+
+          <!-- Error message -->
+          <div id="form-error" class="hidden text-sm text-red-600 font-medium" role="alert"></div>
+
+          <!-- Submit -->
+          <button
+            type="submit"
+            class="w-full py-4 rounded-xl font-semibold text-white text-base transition-all duration-200 hover:opacity-90 active:scale-99"
+            style="background-color: #2E86DE;"
+          >
+            이메일로 보내기
+          </button>
+
+          <p class="text-xs text-center" style="color: rgba(26,26,26,0.45);">
+            제출 시 기본 이메일 앱이 열립니다. 이메일을 직접 발송해 주세요.
+          </p>
+        </form>
+
+        <!-- Fallback email -->
+        <div class="mt-12 pt-10 border-t text-center fade-in" style="border-color: rgba(10,30,61,0.1);">
+          <p class="text-sm mb-2" style="color: rgba(26,26,26,0.55);">이메일로 직접 연락하실 수도 있습니다</p>
+          <a
+            href="mailto:primecore.korea@gmail.com"
+            class="text-xl font-semibold transition-colors duration-200 hover:opacity-75"
+            style="color: #0A1E3D;"
+          >
+            primecore.korea@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  const errorDiv = document.getElementById('form-error') as HTMLDivElement;
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const name = (document.getElementById('name') as HTMLInputElement).value.trim();
+    const email = (document.getElementById('email') as HTMLInputElement).value.trim();
+    const company = (document.getElementById('company') as HTMLInputElement).value.trim();
+    const subject = (document.getElementById('subject') as HTMLInputElement).value.trim();
+    const message = (document.getElementById('message') as HTMLTextAreaElement).value.trim();
+
+    // Validation
+    if (!name || !email || !subject || !message) {
+      errorDiv.textContent = '이름, 이메일, 제목, 메시지는 필수 항목입니다.';
+      errorDiv.classList.remove('hidden');
+      return;
+    }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      errorDiv.textContent = '올바른 이메일 주소를 입력해 주세요.';
+      errorDiv.classList.remove('hidden');
+      return;
+    }
+
+    errorDiv.classList.add('hidden');
+
+    const bodyLines = [
+      `이름: ${name}`,
+      `이메일: ${email}`,
+      company ? `회사명: ${company}` : '',
+      '',
+      `메시지:`,
+      message,
+    ].filter(Boolean);
+
+    const mailtoUrl = `mailto:primecore.korea@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+    window.location.href = mailtoUrl;
+  });
+</script>

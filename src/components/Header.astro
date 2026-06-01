@@ -1,0 +1,85 @@
+---
+const navLinks = [
+  { href: '/', label: '홈' },
+  { href: '/about', label: '회사 소개' },
+  { href: '/content', label: 'AI 동화 콘텐츠' },
+  { href: '/turtle-trader', label: '터틀트레이더' },
+  { href: '/contact', label: '협업 제안' },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header
+  id="main-header"
+  class="header-transparent fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+>
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="/" class="flex items-center gap-3 group" aria-label="Prime Core Solutions 홈">
+      <img
+        src="/logo.jpg"
+        alt="Prime Core Solutions 로고"
+        class="h-9 w-auto object-contain"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <span
+        class="hidden items-center justify-center w-9 h-9 rounded-lg font-bold text-white text-sm"
+        style="background-color:#2E86DE; display:none;"
+        aria-hidden="true"
+      >PCS</span>
+      <span class="text-white font-semibold text-base tracking-tight hidden sm:block">
+        Prime Core Solutions
+      </span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex items-center gap-6" aria-label="주요 메뉴">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class={`text-sm font-medium transition-colors duration-200 ${
+            currentPath === link.href
+              ? 'text-white'
+              : 'text-white/70 hover:text-white'
+          }`}
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button
+      id="menu-btn"
+      class="md:hidden text-white/80 hover:text-white p-2 rounded-md transition-colors"
+      aria-label="메뉴 열기"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div
+    id="mobile-menu"
+    class="hidden md:hidden"
+    style="background-color: rgba(10,30,61,0.98); backdrop-filter: blur(8px);"
+  >
+    <nav class="flex flex-col px-6 py-4 gap-4" aria-label="모바일 메뉴">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class={`text-sm font-medium py-2 border-b border-white/10 transition-colors duration-200 ${
+            currentPath === link.href
+              ? 'text-white'
+              : 'text-white/70 hover:text-white'
+          }`}
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+  </div>
+</header>

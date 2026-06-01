@@ -1,0 +1,145 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="회사 소개 — Prime Core Solutions"
+  description="프라임코어솔루션은 AI 기술을 일상의 영역으로 가져오는 lean product 회사입니다. AI 동화 콘텐츠와 터틀트레이더를 통해 모든 세대가 AI의 혜택을 누리도록 합니다."
+>
+  <Header />
+
+  <main>
+    <!-- Page Hero -->
+    <section
+      class="relative pt-32 pb-20 px-6 overflow-hidden"
+      style="background-color: #0A1E3D;"
+    >
+      <div
+        class="absolute inset-0 opacity-10"
+        style="background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=1920&q=80&auto=format&fit=crop'); background-size: cover; background-position: center;"
+        aria-hidden="true"
+      ></div>
+      <div class="relative z-10 max-w-4xl mx-auto">
+        <div class="fade-in">
+          <span
+            class="inline-block text-xs font-semibold tracking-widest uppercase mb-4 px-3 py-1 rounded-full border"
+            style="color: #2E86DE; border-color: rgba(46,134,222,0.4); background-color: rgba(46,134,222,0.08);"
+          >
+            About
+          </span>
+        </div>
+        <h1 class="fade-in text-4xl sm:text-5xl font-bold text-white mb-6 tracking-tight">
+          회사 소개
+        </h1>
+        <p class="fade-in text-lg leading-relaxed max-w-2xl" style="color: rgba(255,255,255,0.7);">
+          AI 기술을 일상으로 가져오는 lean product 회사
+        </p>
+      </div>
+    </section>
+
+    <!-- Company Description -->
+    <section class="py-20 px-6" style="background-color: #FAFAFA;">
+      <div class="max-w-3xl mx-auto">
+        <div class="fade-in prose-like">
+          <p class="text-lg leading-relaxed mb-6" style="color: #1A1A1A;">
+            프라임코어솔루션은 AI 기술을 일상의 영역으로 가져오는 lean product 회사입니다. 우리는 두 가지 축에서 제품을 만듭니다. 첫째, 아이들이 즐겁게 읽고 자라는 구독형 AI 동화 콘텐츠. 둘째, 누구나 데이터 기반으로 자산을 운용할 수 있는 자동화 자산관리 솔루션 <em>터틀트레이더</em>.
+          </p>
+          <p class="text-lg leading-relaxed" style="color: #1A1A1A;">
+            기술이 어려워서가 아니라, 충분히 쉽지 않아서 외면받는 시대를 끝내는 것 — 그것이 우리의 출발점입니다. 복잡함을 줄이고 본질만 남기는 lean한 접근으로, 모든 세대가 AI의 혜택을 누리도록 합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CEO Card -->
+    <section class="py-16 px-6" style="background-color: white;">
+      <div class="max-w-3xl mx-auto fade-in">
+        <div
+          class="flex flex-col sm:flex-row items-start sm:items-center gap-6 p-8 rounded-2xl border"
+          style="border-color: rgba(10,30,61,0.08);"
+        >
+          <div
+            class="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-white font-bold text-xl"
+            style="background-color: #0A1E3D;"
+            aria-hidden="true"
+          >
+            권
+          </div>
+          <div>
+            <p class="text-xs font-semibold tracking-widest uppercase mb-1" style="color: #2E86DE;">Founder & CEO</p>
+            <h2 class="text-xl font-bold mb-1" style="color: #0A1E3D;">권병준 (Byungjun Kwon)</h2>
+            <p class="text-sm leading-relaxed" style="color: rgba(26,26,26,0.65);">
+              AI 시대를 일상으로 가져오기 위해 프라임코어솔루션을 설립했습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission / Vision / Values -->
+    <section class="py-20 px-6" style="background-color: #FAFAFA;">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-14 fade-in">
+          <h2 class="text-3xl font-bold" style="color: #0A1E3D;">우리가 추구하는 것</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Mission -->
+          <div
+            class="fade-in p-8 rounded-2xl"
+            style="background-color: #0A1E3D;"
+          >
+            <p class="text-xs font-semibold tracking-widest uppercase mb-4" style="color: #2E86DE;">Mission</p>
+            <h3 class="text-lg font-bold text-white mb-3">AI를 모두의 일상으로</h3>
+            <p class="text-sm leading-relaxed" style="color: rgba(255,255,255,0.65);">
+              복잡한 기술을 누구나 쓸 수 있는 형태로 만들어, AI의 혜택이 특정 계층이 아닌 모든 사람에게 닿도록 합니다.
+            </p>
+          </div>
+
+          <!-- Vision -->
+          <div
+            class="fade-in p-8 rounded-2xl border"
+            style="border-color: rgba(10,30,61,0.1); background-color: white;"
+          >
+            <p class="text-xs font-semibold tracking-widest uppercase mb-4" style="color: #2E86DE;">Vision</p>
+            <h3 class="text-lg font-bold mb-3" style="color: #0A1E3D;">AI 네이티브 제품의 기준</h3>
+            <p class="text-sm leading-relaxed" style="color: rgba(26,26,26,0.65);">
+              AI 기반 구독형 서비스의 새로운 기준을 제시하며, 콘텐츠와 자산관리 두 영역에서 지속 가능한 플랫폼을 구축합니다.
+            </p>
+          </div>
+
+          <!-- Values -->
+          <div
+            class="fade-in p-8 rounded-2xl border"
+            style="border-color: rgba(10,30,61,0.1); background-color: white;"
+          >
+            <p class="text-xs font-semibold tracking-widest uppercase mb-4" style="color: #2E86DE;">Values</p>
+            <h3 class="text-lg font-bold mb-3" style="color: #0A1E3D;">Lean · 직관 · 신뢰</h3>
+            <p class="text-sm leading-relaxed" style="color: rgba(26,26,26,0.65);">
+              불필요한 것을 덜어내는 lean 정신, 사용자가 배우지 않아도 쓸 수 있는 직관적 설계, 데이터와 투명성에 기반한 신뢰를 핵심 가치로 삼습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6" style="background-color: #0A1E3D;">
+      <div class="max-w-2xl mx-auto text-center fade-in">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">함께 만들어 가실 분을 찾습니다</h2>
+        <p class="text-base mb-8" style="color: rgba(255,255,255,0.6);">사업 제휴, 협업 제안, 미디어 문의 — 어떤 이야기든 환영합니다.</p>
+        <a
+          href="/contact"
+          class="inline-block px-8 py-4 rounded-xl font-semibold text-white text-base transition-all duration-200 hover:opacity-90 hover:scale-105"
+          style="background-color: #2E86DE;"
+        >
+          협업 제안하기
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

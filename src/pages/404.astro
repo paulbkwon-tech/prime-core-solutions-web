@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="페이지를 찾을 수 없습니다 — Prime Core Solutions"
+  description="요청하신 페이지를 찾을 수 없습니다. Prime Core Solutions 홈으로 돌아가세요."
+>
+  <Header />
+
+  <main
+    class="min-h-screen flex items-center justify-center px-6"
+    style="background-color: #0A1E3D;"
+  >
+    <div class="text-center max-w-lg fade-in">
+      <p class="text-8xl font-bold mb-4" style="color: rgba(46,134,222,0.3);">404</p>
+      <h1 class="text-2xl sm:text-3xl font-bold text-white mb-4">
+        페이지를 찾을 수 없습니다
+      </h1>
+      <p class="text-base mb-10" style="color: rgba(255,255,255,0.6);">
+        요청하신 페이지가 존재하지 않거나 이동되었습니다.
+      </p>
+      <a
+        href="/"
+        class="inline-block px-8 py-4 rounded-xl font-semibold text-white text-base transition-all duration-200 hover:opacity-90 hover:scale-105"
+        style="background-color: #2E86DE;"
+      >
+        홈으로 돌아가기
+      </a>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>
